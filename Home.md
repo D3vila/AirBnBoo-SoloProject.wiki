@@ -4,7 +4,7 @@ this project is a clone of AirBnB with a twist.
 
 AirBnBoo is a haunted location rental marketplace where you can find paranormal places to stay, investigate, or host your home for visiting paranormal enthusiast. 
 
-## [Feature List]()
+## [Feature List](https://github.com/D3vila/AirBnBoo-SoloProject/wiki/Feature-List)
 *  🧛‍♂️List of features needed for the minimum viable product, MVP🧛‍♀️
 
 ## [Database Schema]()
