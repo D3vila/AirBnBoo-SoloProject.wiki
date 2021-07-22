@@ -6,7 +6,7 @@
 * logged out users get directed back to the homepage
 ### 2. Post reviews(only available to logged in users)
 * leave review of location/host
-* Edit x Delete button(AJAX)
+* Delete button(AJAX)
 ### 3. Create Location/host bookings(available to logged in users)
 * when signed in user can make a booking available for booking from other users.
 ### Bonus
