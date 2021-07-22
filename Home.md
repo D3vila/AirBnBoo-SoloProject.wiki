@@ -7,5 +7,5 @@ AirBnBoo is a haunted location rental marketplace where you can find paranormal 
 ## [Feature List](https://github.com/D3vila/AirBnBoo-SoloProject/wiki/Feature-List)
 *  🧛‍♂️List of features needed for the minimum viable product, MVP🧛‍♀️
 
-## [Database Schema](https://github.com/D3vila/AirBnBoo-SoloProject/blob/main/authenticate-me/frontend/public/Images/FInalDB.png)
+## [Database Schema](https://github.com/D3vila/AirBnBoo-SoloProject/wiki/Database-Schema)
 * 🧟‍♂️Schema of the PostgresQL database🧟‍♀️
